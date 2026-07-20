@@ -1,0 +1,210 @@
+// ─── MOCK DATA for development before backend is ready ───
+
+export const mockDoctors = [
+  {
+    _id: '1',
+    name: 'Dr. Ayesha Siddiqui',
+    specialization: 'Cardiologist',
+    qualification: 'MBBS, MD (Cardiology), FACC',
+    experience: 15,
+    rating: 4.9,
+    profileImage: 'https://images.unsplash.com/photo-1559839734-2b71ea197ec2?w=400&h=400&fit=crop&crop=face',
+    reviews: [
+      { userId: 'u1', comment: 'Excellent doctor! Very thorough with explanations.', rating: 5, createdAt: '2025-01-10' },
+      { userId: 'u2', comment: 'Professional and caring. Highly recommend.', rating: 5, createdAt: '2025-01-05' },
+      { userId: 'u3', comment: 'Great experience, felt very comfortable.', rating: 4, createdAt: '2024-12-28' },
+    ],
+    bio: 'Dr. Ayesha Siddiqui is a board-certified cardiologist based in Hyderabad with over 15 years of experience in treating cardiovascular diseases. She specializes in interventional cardiology and preventive heart care.',
+    availableDays: ['Monday', 'Wednesday', 'Friday'],
+    consultationFee: 150,
+  },
+  {
+    _id: '2',
+    name: 'Dr. Imran Baig',
+    specialization: 'Neurologist',
+    qualification: 'MBBS, MD (Neurology), PhD',
+    experience: 12,
+    rating: 4.8,
+    profileImage: 'https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?w=400&h=400&fit=crop&crop=face',
+    reviews: [
+      { userId: 'u1', comment: 'Brilliant doctor with deep knowledge.', rating: 5, createdAt: '2025-01-08' },
+      { userId: 'u4', comment: 'Took time to explain everything clearly.', rating: 5, createdAt: '2024-12-20' },
+    ],
+    bio: 'Dr. Imran Baig is a leading neurologist based in Bengaluru specializing in headache disorders, epilepsy, and neurodegenerative diseases. He has published over 40 research papers.',
+    availableDays: ['Tuesday', 'Thursday', 'Saturday'],
+    consultationFee: 180,
+  },
+  {
+    _id: '3',
+    name: 'Dr. Sana Fathima',
+    specialization: 'Dermatologist',
+    qualification: 'MBBS, MD (Dermatology)',
+    experience: 8,
+    rating: 4.7,
+    profileImage: 'https://images.unsplash.com/photo-1594824476967-48c8b964273f?w=400&h=400&fit=crop&crop=face',
+    reviews: [
+      { userId: 'u2', comment: 'My skin has never looked better!', rating: 5, createdAt: '2025-01-12' },
+      { userId: 'u5', comment: 'Very gentle and knowledgeable.', rating: 4, createdAt: '2025-01-01' },
+    ],
+    bio: 'Dr. Sana Fathima is an expert dermatologist based in Chennai focusing on both medical and cosmetic dermatology. She treats conditions ranging from acne to skin cancer.',
+    availableDays: ['Monday', 'Tuesday', 'Thursday'],
+    consultationFee: 120,
+  },
+  {
+    _id: '4',
+    name: 'Dr. Mohammed Yusuf Khan',
+    specialization: 'Orthopedic Surgeon',
+    qualification: 'MBBS, MS (Ortho), Fellowship Joint Replacement',
+    experience: 20,
+    rating: 4.9,
+    profileImage: 'https://images.unsplash.com/photo-1537368910025-700350fe46c7?w=400&h=400&fit=crop&crop=face',
+    reviews: [
+      { userId: 'u3', comment: 'Did my knee replacement perfectly. Walking like new!', rating: 5, createdAt: '2025-01-15' },
+      { userId: 'u6', comment: 'Very experienced surgeon. Full confidence.', rating: 5, createdAt: '2024-12-15' },
+      { userId: 'u7', comment: 'Post-surgery recovery was smooth thanks to his guidance.', rating: 5, createdAt: '2024-11-30' },
+    ],
+    bio: 'Dr. Mohammed Yusuf Khan is one of the leading orthopedic surgeons in Hyderabad, specializing in joint replacements and sports injuries with 20+ years of experience.',
+    availableDays: ['Wednesday', 'Friday', 'Saturday'],
+    consultationFee: 200,
+  },
+  {
+    _id: '5',
+    name: 'Dr. Nazia Begum',
+    specialization: 'Pediatrician',
+    qualification: 'MBBS, MD (Pediatrics), DCH',
+    experience: 10,
+    rating: 4.8,
+    profileImage: 'https://images.unsplash.com/photo-1551836022-d5d88e9218df?w=400&h=400&fit=crop&crop=face',
+    reviews: [
+      { userId: 'u8', comment: 'Amazing with kids! My daughter loves visiting her.', rating: 5, createdAt: '2025-01-13' },
+      { userId: 'u9', comment: 'Very patient and understanding.', rating: 5, createdAt: '2025-01-02' },
+    ],
+    bio: 'Dr. Nazia Begum is a compassionate pediatrician based in Kochi dedicated to children health from newborns to adolescents. She believes in holistic child development.',
+    availableDays: ['Monday', 'Wednesday', 'Thursday', 'Saturday'],
+    consultationFee: 100,
+  },
+  {
+    _id: '6',
+    name: 'Dr. Abdul Rahman Sheikh',
+    specialization: 'General Physician',
+    qualification: 'MBBS, MD (Internal Medicine)',
+    experience: 18,
+    rating: 4.6,
+    profileImage: 'https://images.unsplash.com/photo-1622253692010-333f2da6031d?w=400&h=400&fit=crop&crop=face',
+    reviews: [
+      { userId: 'u10', comment: 'Reliable family doctor. Always available.', rating: 5, createdAt: '2025-01-09' },
+      { userId: 'u1', comment: 'Good for regular checkups and consultations.', rating: 4, createdAt: '2024-12-25' },
+    ],
+    bio: 'Dr. Abdul Rahman Sheikh is a seasoned general physician based in Bengaluru who believes in preventive care and building long-term patient relationships.',
+    availableDays: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+    consultationFee: 80,
+  },
+];
+
+export const specializations = [
+  'All Specializations',
+  'Cardiologist',
+  'Neurologist',
+  'Dermatologist',
+  'Orthopedic Surgeon',
+  'Pediatrician',
+  'General Physician',
+  'Gynecologist',
+  'ENT Specialist',
+  'Ophthalmologist',
+  'Psychiatrist',
+];
+
+export const timeSlots = [
+  '09:00 AM', '09:30 AM', '10:00 AM', '10:30 AM',
+  '11:00 AM', '11:30 AM', '12:00 PM', '12:30 PM',
+  '02:00 PM', '02:30 PM', '03:00 PM', '03:30 PM',
+  '04:00 PM', '04:30 PM', '05:00 PM', '05:30 PM',
+];
+
+export const services = [
+  {
+    id: 1,
+    title: 'Find a Doctor',
+    description: 'Browse our network of experienced doctors across all specializations and book appointments instantly.',
+    icon: 'doctor',
+    link: '/doctors',
+  },
+  {
+    id: 2,
+    title: 'Order Medicines',
+    description: 'Search, compare, and order medicines online with doorstep delivery and great discounts.',
+    icon: 'medicine',
+    link: '/medicines',
+  },
+  {
+    id: 3,
+    title: 'Book Lab Tests',
+    description: 'Schedule lab tests from the comfort of your home with certified labs and fast results.',
+    icon: 'lab',
+    link: '/lab-tests',
+  },
+  {
+    id: 4,
+    title: 'Emergency Services',
+    description: 'Instant access to ambulance, blood banks, nearby hospitals, and emergency contacts.',
+    icon: 'emergency',
+    link: '/emergency',
+  },
+  {
+    id: 5,
+    title: 'Health Blog',
+    description: 'Stay informed with expert health tips, disease prevention guides, and wellness articles.',
+    icon: 'blog',
+    link: '/blog',
+  },
+  {
+    id: 6,
+    title: 'AI Health Assistant',
+    description: 'Get instant health guidance, symptom checking, and personalized health recommendations.',
+    icon: 'ai',
+    link: '/contact',
+  },
+];
+
+export const testimonials = [
+  {
+    id: 1,
+    name: 'Fathima Zohra',
+    role: 'Patient',
+    comment: 'MediCare made it so easy to find a specialist and book an appointment. The whole process was seamless and the doctor was excellent!',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&fit=crop&crop=face',
+  },
+  {
+    id: 2,
+    name: 'Syed Anwar Hussain',
+    role: 'Patient',
+    comment: 'I ordered my monthly medicines through MediCare and they arrived the next day. Great prices and very convenient!',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&fit=crop&crop=face',
+  },
+  {
+    id: 3,
+    name: 'Ruksana Parveen',
+    role: 'Patient',
+    comment: 'The emergency contacts feature saved my father\'s life. We found the nearest hospital in seconds. Thank you MediCare!',
+    rating: 5,
+    avatar: 'https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&fit=crop&crop=face',
+  },
+  {
+    id: 4,
+    name: 'Zahid Ahmed Khan',
+    role: 'Patient',
+    comment: 'Lab test booking was incredibly smooth. Got my results within 24 hours. Highly recommend this platform.',
+    rating: 4,
+    avatar: 'https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=100&h=100&fit=crop&crop=face',
+  },
+];
+
+export const healthStats = [
+  { id: 1, label: 'Happy Patients', value: 15000, suffix: '+' },
+  { id: 2, label: 'Expert Doctors', value: 200, suffix: '+' },
+  { id: 3, label: 'Lab Tests Done', value: 5000, suffix: '+' },
+  { id: 4, label: 'Medicines Available', value: 10000, suffix: '+' },
+];
